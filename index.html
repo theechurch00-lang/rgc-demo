@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Redeemed Gospel Church Kitui Town — Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html"><img src="assets/images/logo c.png" alt="Redeemed Gospel Church Kitui Town"
+          class="logo"> Redeemed Gospel Church Kitui Town</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
+      <nav class="nav" id="siteNav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="sermons.html">Sermons</a>
+        <a href="events.html">Events</a>
+        <a href="ministries.html">Ministries</a>
+        <a href="give.html">Give</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg" style="background-image:url('assets/images/hero_bg.png')"></div>
+      <div class="container hero-content">
+        <h1>Redeemed Gospel Church Kitui Town</h1>
+        <p class="lead">A welcoming community discovering faith, grace, and purpose together in the heart of Kitui Town.
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#">Join Us This Sunday</a>
+          <a class="btn" href="sermons.html">Watch Sermons</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="preview container">
+      <div class="split">
+        <div>
+          <h2>Upcoming Events</h2>
+          <div class="card-grid">
+            <!-- TODO: Replace these static cards with API-driven event items -->
+            <article class="card">
+              <img src="assets/images/event_outreach.png" alt="Community Outreach">
+              <div class="card-body">
+                <h3>Community Outreach</h3>
+                <p class="muted">Sun, Dec 14 • 10:00 AM</p>
+                <p>Join us for a neighborhood outreach and free community lunch.</p>
+              </div>
+            </article>
+            <article class="card">
+              <img src="assets/images/event_choir.png" alt="Christmas Choir Practice">
+              <div class="card-body">
+                <h3>Christmas Choir Practice</h3>
+                <p class="muted">Wed, Dec 17 • 7:00 PM</p>
+                <p>Practice for the annual Christmas choir concert.</p>
+              </div>
+            </article>
+            <article class="card">
+              <img src="assets/images/event_youth.png" alt="Youth Night">
+              <div class="card-body">
+                <h3>Youth Night</h3>
+                <p class="muted">Fri, Dec 19 • 6:30 PM</p>
+                <p>Games, worship, and a message for youth ages 12-18.</p>
+              </div>
+            </article>
+          </div>
+          <a class="link-more" href="events.html">See all events →</a>
+        </div>
+
+        <div>
+          <h2>Latest Sermons</h2>
+          <div class="card-grid">
+            <!-- TODO: Replace with API-driven sermons list -->
+            <article class="card">
+              <img src="https://picsum.photos/600/400?random=21" alt="Sermon thumbnail">
+              <div class="card-body">
+                <h3><a href="sermon.html">Finding Hope in Hard Times</a></h3>
+                <p class="muted">Dec 1 • Pastor Sarah</p>
+              </div>
+            </article>
+            <article class="card">
+              <img src="https://picsum.photos/600/400?random=22" alt="Sermon thumbnail">
+              <div class="card-body">
+                <h3><a href="sermon.html">The Power of Community</a></h3>
+                <p class="muted">Nov 24 • Pastor James</p>
+              </div>
+            </article>
+            <article class="card">
+              <img src="https://picsum.photos/600/400?random=23" alt="Sermon thumbnail">
+              <div class="card-body">
+                <h3><a href="sermon.html">Grace and Action</a></h3>
+                <p class="muted">Nov 17 • Pastor Maria</p>
+              </div>
+            </article>
+          </div>
+          <a class="link-more" href="sermons.html">Browse sermons →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="pastors container">
+      <h2>Meet Our Pastors</h2>
+      <div class="people-grid">
+        <!-- TODO: Replace with API-driven leadership data -->
+        <div class="person">
+          <img src="https://picsum.photos/300/300?random=31" alt="Pastor placeholder">
+          <h3>Pastor Sarah Thompson</h3>
+          <p class="muted">Lead Pastor</p>
+        </div>
+        <div class="person">
+          <img src="https://picsum.photos/300/300?random=32" alt="Pastor placeholder">
+          <h3>Pastor James Lee</h3>
+          <p class="muted">Associate Pastor</p>
+        </div>
+        <div class="person">
+          <img src="https://picsum.photos/300/300?random=33" alt="Pastor placeholder">
+          <h3>Pastor Maria Gomez</h3>
+          <p class="muted">Community Pastor</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="newsletter container">
+      <div class="newsletter-inner">
+        <div>
+          <h2>Get Our Newsletter</h2>
+          <p class="muted">Stay up to date with events and sermons (demo form).</p>
+        </div>
+        <form id="newsletterForm" class="form-inline" onsubmit="return handleDemoSubmit(event)">
+          <input type="email" placeholder="Your email" required>
+          <button class="btn btn-primary" type="submit">Sign Up</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <h3>Redeemed Gospel Church Kitui Town</h3>
+        <p class="muted">Kitui Town, Kitui County</p>
+        <p class="muted">Phone: +254 (0) 712 345 678 • Email: hello@redeemedgospel.church</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <nav class="footer-nav">
+          <a href="about.html">About</a>
+          <a href="sermons.html">Sermons</a>
+          <a href="events.html">Events</a>
+          <a href="give.html">Give</a>
+        </nav>
+      </div>
+      <div>
+        <h4>Follow Us</h4>
+        <div class="social">
+          <a href="https://facebook.com">Facebook</a>
+          <a href="https://instagram.com">Instagram</a>
+          <a href="https://youtube.com">YouTube</a>
+        </div>
+      </div>
+    </div>
+    <div class="copyright">© Redeemed Gospel Church Kitui Town. All rights reserved.</div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
